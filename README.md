@@ -1,1 +1,1 @@
-# dota-tracker.
+# dota-tracker
